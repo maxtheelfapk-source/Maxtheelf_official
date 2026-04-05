@@ -9,7 +9,13 @@ For full download and latest updates, visit:
 👉 https://maxtheelf.app
 
 ## 📥 Download
-Download the latest version from the official website.
+The official and latest version of Max The Elf is available on the official website.
+
+For secure download and full setup guide, visit:
+👉 https://maxtheelf.app
+
+## ✅ Official Source
+This GitHub repository represents the official presence of Max The Elf project.
 
 ## ✨ Features
 - Smooth gameplay
